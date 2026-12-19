@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.5*%
+%TF.CreationDate,2026-10-10T21:02:48+08:00*%
+%TF.ProjectId,ESP32-C3-Mini,45535033-322d-4433-932d-4d696e692e6b,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.5) date 2026-10-10 21:02:48*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X119000000Y-78500000D02*
+X150500000Y-78500000D01*
+X150500000Y-115500000D01*
+X119000000Y-115500000D01*
+X119000000Y-78500000D01*
+M02*
